@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* ===== Main Card Wrapper ===== */
+.page-wrapper {
+    width: 1200px;
+    height: 800px;
+    background: white;
+    display: flex;
+}
+
+
+/* ===== Container (Left + Right Split) ===== */
+.container {
+    display: flex;
+    width: 100%;
+}
+
+
+/* ===== Left Side (Login Form) ===== */
+.left {
+    flex: 1;
+    padding: 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left h1 {
+    color: #5a67d8;
+    margin-bottom: 30px;
+}
+
+.left h2 {
+    margin-bottom: 5px;
+}
+
+.left p {
+    margin-bottom: 50px;
+    margin-top: 5px;
+    color: #555;
+}
+
+
+/* Input Styling */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid #5a67d8;
+}
+
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: white;
+    cursor: pointer;
+    margin-top: 30px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+button:hover {
+    background: white;
+}
+
+
+/* Right Side (Image + Overlay Text) */
+.right {
+    flex: 1;
+    background:
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url(food1.jpg) no-repeat center center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 100px;
+}
+
+
+/* Right Side Text Styling */
+.right h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.right p {
+    font-size: 20px;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.right .author {
+    font-weight: normal;
+    margin-top: 10px;
+}
